@@ -8,7 +8,9 @@ public class linearSearch{
         if(arr[n-1]==key){
             return n-1;
         }
+        else{
         return linearSearch(arr,n-1,key);
+        }
     }
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
